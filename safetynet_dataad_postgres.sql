@@ -1,7 +1,6 @@
 -- SafetyNet: twelve-table Database Administration prototype.
 -- Run once in a new PostgreSQL database using pgAdmin or psql.
 -- Requires PostGIS to be installed on the server. No existing tables are dropped.
--- This is a new implementation, not a migration of improved_barangayDB.sql.
 
 BEGIN;
 
@@ -11,7 +10,7 @@ SET LOCAL search_path = safetynet_dataad, public, extensions;
 SET LOCAL TIME ZONE 'Asia/Manila';
 REVOKE ALL ON SCHEMA safetynet_dataad FROM PUBLIC;
 
--- 1. Fixed coverage for this DataAd prototype: Batasan Hills only.
+-- 1. coverage for this DataAd prototype: Batasan Hills only.
 -- PSGC source: https://psa.gov.ph/classification/psgc/brgydetail/1381300139
 CREATE TABLE barangay (
     psgc_code CHAR(10) PRIMARY KEY,

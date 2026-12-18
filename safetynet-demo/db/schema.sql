@@ -1,7 +1,6 @@
 -- SafetyNet: twelve-table Database Administration prototype.
 -- Run once in a new PostgreSQL database using pgAdmin or psql.
 -- Requires PostGIS to be installed on the server. No existing tables are dropped.
--- This is a new implementation, not a migration of improved_barangayDB.sql.
 
 BEGIN;
 
