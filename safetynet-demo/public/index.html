@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-type="software">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SafetyNet household safety and evacuation management for the Batasan Hills pilot.">
+  <meta name="page-type" content="software">
+  <meta name="site-kind" content="software">
+  <title>SafetyNet · Barangay operations</title>
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/vendor/leaflet/leaflet.js" defer></script>
+  <script src="/presentation.js" defer></script>
+  <script src="/spatial-map.js" defer></script>
+  <script src="/app.js" defer></script>
+</head>
+<body class="auth-locked">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <a href="#overview" class="brand"><svg viewBox="0 0 32 36" width="30" height="34" aria-hidden="true"><path d="M16 2 29 7v10c0 8-7 13-13 17C10 30 3 25 3 17V7Z" fill="none" stroke="currentColor" stroke-width="2"/><path d="m9 17 5 5 10-11" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>SafetyNet</span></a>
+    <p class="sidebar-sub">Barangay operations</p>
+    <nav aria-label="Main navigation">
+      <a href="#overview" data-page="overview">Safety overview</a>
+      <a href="#map" data-page="map">Spatial map</a>
+      <a href="#households" data-page="households">Households</a>
+      <a href="#residents" data-page="residents">Residents</a>
+      <a href="#events" data-page="events">Disaster events</a>
+      <a href="#shelters" data-page="shelters">Evacuation centers</a>
+      <a href="#officials" data-page="officials">Barangay officials</a>
+      <a href="#account" data-page="account">Account</a>
+      <a href="#guide" data-page="guide">System walkthrough</a>
+    </nav>
+    <div class="sidebar-foot"><strong>Batasan Hills</strong><span>Quezon City · Pilot coverage</span><span>PSGC 1381300139</span></div>
+  </aside>
+  <div class="workspace">
+    <header class="topbar">
+      <span id="connection">Connecting to PostgreSQL…</span>
+      <div class="topbar-actions">
+        <span id="user-badge" class="user-badge" hidden></span>
+        <button type="button" id="refresh" class="secondary">Refresh records</button>
+        <button type="button" id="sign-out" class="secondary" hidden>Sign out</button>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      <div class="notice" id="mode-notice">Barangay operations · Local workspace</div>
+      <p id="notice" role="status" aria-live="polite"></p>
+      <div id="error" role="alert" hidden></div>
+      <div id="content"><h1>Loading SafetyNet</h1><p>Checking your session and database connection.</p></div>
+      <noscript><p>This application requires JavaScript. Enable it and refresh the page.</p></noscript>
+    </main>
+    <footer>SafetyNet · Database Administration prototype <span>Times shown in Asia/Manila</span></footer>
+  </div>
+</body>
+</html>

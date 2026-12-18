@@ -1,0 +1,22 @@
+# macOS & OS clutter
+.DS_Store
+._*
+Thumbs.db
+
+# Environment & local credentials
+.env
+.env.local
+
+# Node dependencies & logs
+node_modules/
+npm-debug.log*
+*.log
+
+# Isolated demo PostgreSQL runtime & backups
+safetynet-demo/.local-db/
+safetynet-demo/.runtime/
+*.backup
+*.dump
+
+# Submission archives
+*.zip
