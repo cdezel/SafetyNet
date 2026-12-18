@@ -4,7 +4,20 @@ Run the **SafetyNet** web app locally with PostgreSQL + PostGIS. No code editor 
 
 ---
 
-## Step 1: Install Two Programs (One-Time)
+## Step 1: Extract the Project (ZIP File)
+
+1. Locate the submitted `SafetyNet` `.zip` file.
+2. Right-click the `.zip` file → **Extract All…** → choose a regular folder (such as `Documents` or `Desktop`) and click **Extract**.
+   *(Do **not** open or run commands from inside the `.zip` preview window — always use the extracted `SafetyNet` folder.)*
+
+> **Optional — Getting the project from GitHub instead:** Open [github.com/cdezel/SafetyNet](https://github.com/cdezel/SafetyNet) and click **Code → Download ZIP** (then extract it as above), **or** if Git is installed, open PowerShell where you want the folder and run:
+> ```powershell
+> git clone https://github.com/cdezel/SafetyNet.git
+> ```
+
+---
+
+## Step 2: Install Two Programs (One-Time)
 
 1. **Node.js (v22.21 or newer)**
    - Download the **LTS** installer from [nodejs.org](https://nodejs.org/) and install with default settings.
@@ -16,9 +29,9 @@ Run the **SafetyNet** web app locally with PostgreSQL + PostGIS. No code editor 
 
 ---
 
-## How to Open PowerShell in the App Folder
+## Step 3: Open PowerShell in the App Folder
 
-1. Open **File Explorer** and go into the `safetynet-demo` folder inside the project directory.
+1. Open **File Explorer** and go into the extracted `SafetyNet` folder → `safetynet-demo`.
 2. Click the **address bar** at the top, type `powershell`, and press **Enter** *(or right-click an empty spot → **Open in Terminal**)*.
 
 > **Important:** Do **not** open PowerShell as Administrator (PostgreSQL blocks running from an Admin window).
@@ -102,6 +115,7 @@ Open **http://127.0.0.1:3000** and create your first Administrator account on th
 ---
 
 ## macOS / Linux Notes
+- **Extract:** Double-click the `.zip` file on macOS (or run `unzip SafetyNet*.zip` on Linux), or clone via `git clone https://github.com/cdezel/SafetyNet.git`.
 - **Install:** Node.js 22.21+ and [Postgres.app](https://postgresapp.com/) (macOS, includes PostGIS) or `sudo apt install postgresql postgis` (Ubuntu/Debian).
 - **Quick Start:** Open Terminal in `safetynet-demo` and run `npm install && npm run demo`.
 - **Option 2:** Run `cp .env.example .env`, set `PGUSER` (your Mac username for Postgres.app, blank `PGPASSWORD`), load the two `.sql` files in pgAdmin or `psql`, then run `npm start`.
