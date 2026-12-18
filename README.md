@@ -15,10 +15,6 @@ Family grouping, household accounts, official PHIVOLCS/NOAH GIS shapefiles, offl
 | File or folder | Purpose |
 | --- | --- |
 | [LOCAL_HOSTING_GUIDE.md](LOCAL_HOSTING_GUIDE.md) | Step-by-step local hosting guide for Windows, macOS, and Linux (also available as [LOCAL_HOSTING_GUIDE.pdf](LOCAL_HOSTING_GUIDE.pdf)). |
-| [SCHEMA_DIAGRAM.md](SCHEMA_DIAGRAM.md) | Entity–relationship diagram (12 tables), 4-view dependency diagram, ASCII map, and index summary. |
-| [SAFETYNET_DATAAD_POSTGRES.md](SAFETYNET_DATAAD_POSTGRES.md) | Setup, schema behavior, limitations, backup, and restore instructions. |
-| [SAFETYNET_DATAAD_STUDY_GUIDE.md](SAFETYNET_DATAAD_STUDY_GUIDE.md) | Table relationships, SQL explanations, demonstration steps, and presentation preparation. |
-| [CHANGELOG.md](CHANGELOG.md) | Version history of schema, spatial map, and authentication updates. |
 | [safetynet_dataad_postgres.sql](safetynet_dataad_postgres.sql) | Creates the twelve-table schema, constraints, indexes, and views in a new PostgreSQL database. |
 | [safetynet_dataad_roles.sql](safetynet_dataad_roles.sql) | Configures least-privilege PostgreSQL roles (`safetynet_admin`, `safetynet_responder`, `safetynet_app`). |
 | [safetynet_dataad_demo.sql](safetynet_dataad_demo.sql) | Loads fictional sample records and demonstrates queries. |
@@ -31,7 +27,14 @@ Family grouping, household accounts, official PHIVOLCS/NOAH GIS shapefiles, offl
 
 For a step-by-step walkthrough (Windows, macOS, or Linux), see [LOCAL_HOSTING_GUIDE.md](LOCAL_HOSTING_GUIDE.md) or [LOCAL_HOSTING_GUIDE.pdf](LOCAL_HOSTING_GUIDE.pdf).
 
-For a database-only demonstration, follow [the setup notes](SAFETYNET_DATAAD_POSTGRES.md) from this repository root.
+For a database-only demonstration, follow **Option 2** in [LOCAL_HOSTING_GUIDE.md](LOCAL_HOSTING_GUIDE.md) (pgAdmin) or run from this repository root with `psql`:
+
+```sh
+createdb safetynet_dataad
+psql -X -v ON_ERROR_STOP=1 -d safetynet_dataad -f safetynet_dataad_postgres.sql
+psql -X -v ON_ERROR_STOP=1 -d safetynet_dataad -f safetynet_dataad_demo.sql
+psql -X -v ON_ERROR_STOP=1 -d safetynet_dataad -f safetynet_dataad_verify.sql
+```
 
 For the web demonstration, follow [the app README](safetynet-demo/README.md). From the repository root:
 
